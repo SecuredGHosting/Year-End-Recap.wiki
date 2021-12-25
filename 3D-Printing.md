@@ -1,0 +1,1 @@
+Klipper/Octoprint on Ender 3 Pro with SKR mini E3 v2.0 
