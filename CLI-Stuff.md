@@ -15,3 +15,11 @@ PowerShell should be run as Administrator to be able to execute the below steps
 Set-Service -Name ssh-agent -StartupType Automatic
 Set-Service -Name ssh-agent -Status Running
 ```
+
+**That's it!**
+You should now be able to execute ssh-keygen, ssh-agent, and ssh-add from PowerShell.
+```
+PS C:\Users\anoop> ssh-add
+Enter passphrase for C:\Users\anoop/.ssh/id_rsa:
+Identity added: C:\Users\anoop/.ssh/id_rsa (anoop@DESKTOP-ABCD123)
+```
